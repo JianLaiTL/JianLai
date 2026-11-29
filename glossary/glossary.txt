@@ -7112,7 +7112,6 @@ F凌寒	Ling Han
 南塘湖	Southern Pond Lake
 梦粱国	Blissful Dream Nation
 脉络学	theory of context	a theory from the abbot of the Observing Dao Temple
-事功学	theory of practical ability
 陪都	temporary capital
 流霞洲	Flowing Dawn Continent
 骸骨滩	Skeleton Shoal
@@ -7798,3 +7797,5 @@ F凌寒	Ling Han
 蒲老儿	Old Man Pu
 朝暮	Zhao Mu
 举形	Ju Xing
+事功学	theory of pragmatism
+齐渡	Uniform River
