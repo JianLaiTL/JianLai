@@ -7808,3 +7808,5 @@ F凌寒	Ling Han
 雪舟	Xue Zhou
 投霓城	Casting Iridescence City
 细柳	Xi Liu
+飞升城	Ascended City
+泉府	Treasury Manor
