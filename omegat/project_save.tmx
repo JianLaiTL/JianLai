@@ -21750,6 +21750,14 @@ A bastard young boy carrying a huge sword case on his back, with the numerous br
     </tu>
     <tu>
       <tuv lang="zh-CN">
+        <seg>一位身高丈余的妖族纯粹武夫，落地后，环顾四周，挑了个方向，选择笔直一线，横穿城池众多坊市，大小墙头，各色建筑，都被一撞而开，偶有运气极差的人，被撞得稀烂，尸骨无存。一直撞到外城墙，再更换一条路线，以坚韧肉身作为锋刃，笔直切割城池，乐此不疲。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261213T213041Z" creationid="soiln" creationdate="20261213T213041Z">
+        <seg>A demonic pure martial artist that stood at over ten feet tall crashed down to the ground before setting off in a certain direction, barreling straight through all of the buildings and structures that stood in his path. All those who were able to get out of the way in time were instantly erased from existence by sheer force, and the demonic martial artist ran all the way through the outer city wall before picking another direction, slicing back and forth through the city with relish.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
         <seg>一位躲之不及的妖族修士，身材魁梧，身高两丈，抡起大锤朝那砸下。</seg>
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20260707T104439Z" creationid="Yuanl" creationdate="20260707T104439Z">
@@ -126624,6 +126632,14 @@ This left a deep impression on Chen Ping'an, and he also became slightly curious
     </tu>
     <tu>
       <tuv lang="zh-CN">
+        <seg>其余五位妖族修士纷纷落在城池当中，虽然护城大阵并未被摧破，但是终究未能遮挡住他们的强横闯入。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261213T212745Z" creationid="soiln" creationdate="20261213T212745Z">
+        <seg>The other five demonic cultivators descended into the city, and even though the city's protective formation remained intact, it was powerless to stop their forced entry.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
         <seg>其余五把，分别名为经书，镇嶽，浩然气，红妆，云纹。</seg>
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20231105T094626Z" creationid="Yuanl" creationdate="20231105T094626Z">
@@ -220283,6 +220299,14 @@ The great demon didn't forget to wreak havoc as it swam, yet each time it attemp
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20250719T115401Z" creationid="Yuanl" creationdate="20250719T115215Z">
         <seg>There was a night curfew in the city, and Chen Ping'an traveled by himself to the ghost residence. He had asked about this place when talking to the shopkeepers of the incense shops before.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
+        <seg>城中有那武庙香火祭祀的一位金甲神人，大步离开门槛，似乎被仙师提醒切莫离开祠庙，这尊曾是一国忠烈的英灵，仍是提起那把香火浸染数百年的宝刀，主动现身迎战，御风而起，却被那黑袍男子以本命飞剑击裂金身，一身裂缝细密如蛛网的金甲神人，怒喝一声，依旧双手握刀，于虚空处重重一踏，劈砍向那头年轻剑仙小畜生，只是飞剑绕弧又至，金身轰然崩碎，人间城池，就像下了一场金色雨水。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261213T212708Z" creationid="soiln" creationdate="20261213T212708Z">
+        <seg>Inside the city was a deity in golden armor worshiped in a martial sage temple, and it stepped out of the temple to face the enemy. The deity was once a heroic spirit of the nation, and it raised its saber to fight, only to have its godly body shattered by the black-robed man's bonded flying sword. Even with its entire body riddled with countless fine cracks, the deity refused to back down, letting loose a thunderous roar as it swung its mighty saber down upon the young sword immortal with both hands. However, another strike from the black-robed man's bonded flying sword was enough to reduce it to smithereens, and the shattered fragments of its godly came cascading down upon the city like a bout of golden rain.</seg>
       </tuv>
     </tu>
     <tu>
@@ -903792,8 +903816,8 @@ Because of this, a flying sword was sent to the new prefectural office to the no
       <tuv lang="zh-CN">
         <seg>随着太平山和扶乩宗先后覆灭，桐叶洲再无三垣四象大阵，天时更换，成了荀渊和姜尚真身在蛮荒天下，尤其是飞升境荀渊，在去年末，已经被仰止联手绯妃，截杀过一次，传言荀渊已经逃离桐叶洲，遁入一处海域秘境，然后有个「扎羊角辫子的小姑娘」，跟了过去。</seg>
       </tuv>
-      <tuv lang="en-US" changeid="soiln" changedate="20261213T212151Z" creationid="soiln" creationdate="20261213T212151Z">
-        <seg>With the fall of Peace and Tranquility Mountain and the Planchette Writing Sect, the Three Enclosures and Four Symbols Formation ceased to exist. As the demonic forces continued to advance, Xun Yuan and Jiang Shangzhen eventually found themselves behind enemy lines. Xun Yuan had already been intercepted once by Yang Zhi and Fei Fei at the end of the previous year, and it was said that he had already left the Parasol Leaf Continent and fled into a s</seg>
+      <tuv lang="en-US" changeid="soiln" changedate="20261213T212221Z" creationid="soiln" creationdate="20261213T212151Z">
+        <seg>With the fall of Peace and Tranquility Mountain and the Planchette Writing Sect, the Three Enclosures and Four Symbols Formation ceased to exist. As the demonic forces continued to advance, Xun Yuan and Jiang Shangzhen eventually found themselves behind enemy lines. Xun Yuan had already been intercepted once by Yang Zhi and Fei Fei at the end of the previous year, and it was said that he had already left the Parasol Leaf Continent and fled into a secret realm out at sea, with Xiao Xun hot on his tail.</seg>
       </tuv>
     </tu>
     <tu>
@@ -944820,6 +944844,14 @@ The river god in black was accustomed to this already, and it was, in fact, quit
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20240804T021155Z" creationid="Yuanl" creationdate="20240804T021155Z">
         <seg>The old man in black opened his eyes and replied with a smile, "It's already been close to thirty years since I last traveled outside, yet someone actually remembers my title still?"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
+        <seg>黑袍男子手持长剑，先一剑破开山水大阵，再一剑劈掉数件呼啸而至的攻伐法宝。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261213T212402Z" creationid="soiln" creationdate="20261213T212345Z">
+        <seg>The black-robed man drew his sword, and with just a single slash, he was able to slice open the protective formation. Then with another slash of his sword, he warded off several offensive immortal treasures that had been sent hurtling toward him.</seg>
       </tuv>
     </tu>
     <tu>
