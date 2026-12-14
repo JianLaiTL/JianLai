@@ -19688,8 +19688,8 @@ As opposed to escalating the conflict, the man slammed a lesser heat coin onto t
       <tuv lang="zh-CN">
         <seg>一位女子剑修改了主意，御剑来到雨四这边。</seg>
       </tuv>
-      <tuv lang="en-US" changeid="soiln" changedate="20261214T155108Z" creationid="soiln" creationdate="20261214T155108Z">
-        <seg>A female sword cultivator changed her mind and flew over to Yu Si atop her flying sword, leaving a spectacular streak of iridescent sword light in her wake.</seg>
+      <tuv lang="en-US" changeid="soiln" changedate="20261214T155808Z" creationid="soiln" creationdate="20261214T155108Z">
+        <seg>A female sword cultivator changed her mind and flew over to Yu Si atop her longsword, leaving a spectacular streak of iridescent sword light in her wake.</seg>
       </tuv>
     </tu>
     <tu>
@@ -97083,10 +97083,28 @@ However, the soldiers would have never imagined that the two groups of cultivato
     </tu>
     <tu>
       <tuv lang="zh-CN">
+        <seg>仙藻伸手指向城内一处，问道：「又瞧见了这类牌坊，好些地方都有，我和姐姐也认不得上边的字，雨四公子，你读过书，对浩然天下很了解，它们是做什么的？」</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261214T160706Z" creationid="soiln" creationdate="20261214T160706Z">
+        <seg>Xian Zao pointed at something in the city and remarked, "I've seen quite a few of these archways now. They seem to be rather common in the Majestic World, but my sister and I can never decipher the things written on them. You know a lot more about the Majestic World than us; do you know what purpose these archways serve, Young Master Yu Si?"</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
         <seg>仙藻幻化人形后的模样，是个下巴尖尖、模样娇俏的女子，她拎起裙角，施了一个万福，喊了声雨四公子。</seg>
       </tuv>
       <tuv lang="en-US" changeid="soiln" changedate="20261214T155736Z" creationid="soiln" creationdate="20261214T155736Z">
         <seg>In her human form, Xian Zao was a dainty young woman with a pointy chin, and she picked up the hem of her dress before extending a curtsy to Yu Si, who merely smiled and nodded in response.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
+        <seg>仙藻收起佩剑后，坐在雨四不远处，却没敢太靠近，她双手托腮望向乱哄哄的城池，轻声道：「雨四公子，真有些杀得乏了。浩然天下，怎的有这么多的城啊，京城州城郡城县城，城多，人更多，好在他们胆子太小，都是先把自己吓了个半死，没什么反抗。起先吧，我还高兴来着，想着总算不用像是在剑气长城那般凶险拼命了，可是杀多了，一茬一茬的，怪腻味。」</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261214T160313Z" creationid="soiln" creationdate="20261214T160203Z">
+        <seg>After sheathing her sword, Xian Zao sat down not far away from Yu Si, but didn't dare to get too close.
+
+She rested her chin on her hands as she looked down at the chaotic city below and sighed, "I'm truly getting a little weary of all this killing, Young Master Yu Si. Why are there so many cities and people in the Majestic World? It's a good thing all of the people in this world are cowards. They're so scared of us that they intimidate themselves into submission and barely offer any resistance. In the beginning, I was really glad that this was the case because it meant that the battles weren't as perilous as those on the Sword Qi Great Wall, but over time, it's become really boring and repetitive."</seg>
       </tuv>
     </tu>
     <tu>
@@ -535587,6 +535605,14 @@ He was afraid that Ma Kuxuan would offend the True God who had the surname Yin, 
     </tu>
     <tu>
       <tuv lang="zh-CN">
+        <seg>真真正正的世道很乱，大妖横行天下，一座天下，以至于从无「滥杀」一说。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261214T160505Z" creationid="soiln" creationdate="20261214T160505Z">
+        <seg> </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
         <seg>真真正正被浩然天地正统所认可！</seg>
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20240706T064926Z" creationid="Yuanl" creationdate="20240706T064854Z">
@@ -644931,6 +644957,14 @@ Qi Shou also had three bonded flying swords, with Flying Kite being the quickest
     </tu>
     <tu>
       <tuv lang="zh-CN">
+        <seg>蛮荒天下，在托月山大祖现身之前，是那万年乱世。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261214T160505Z" creationid="soiln" creationdate="20261214T160505Z">
+        <seg>Prior to the emergence of the patriarch of Holding Moon Mountain, the Savage World had been in a state of perpetual war and chaos for ten thousand years. It was a world in which great demons did whatever they pleased, and those below them were thankful just to be alive.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
         <seg>蛮荒天下，拖拽天上一轮月，来到人间，撞向剑气长城。</seg>
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20260923T210625Z" creationid="Yuanl" creationdate="20260923T210625Z">
@@ -644939,10 +644973,26 @@ Qi Shou also had three bonded flying swords, with Flying Kite being the quickest
     </tu>
     <tu>
       <tuv lang="zh-CN">
+        <seg>蛮荒天下，文字古老，据说与浩然天下勉强算是同源，却不同流，各有演化，可就因为「文字同源」，哪怕勉强，儒家圣人的本命字，依旧让所有大妖忌惮不已。蛮荒天下约莫千年之前，开始逐渐流传一种被称为「水云书」的文字，是那位「天下文海」周先生所创。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261214T161022Z" creationid="soiln" creationdate="20261214T160857Z">
+        <seg>The language of the Savage World was extremely ancient, but it came from the same origins as the languages of the Majestic World. Over time, the languages had evolved to become completely different, but due to their shared origins, the kindred characters of Confucian sages still had a profound effect on great demons. Around a thousand years ago, a type of new language known as cloud water text began to circulate in the Savage World, and it had been created by Zhou Mi.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
         <seg>蛮荒天下，没有规矩，很舒坦，但其实偶尔也麻烦。</seg>
       </tuv>
       <tuv lang="en-US" changeid="soiln" changedate="20260625T172951Z" creationid="soiln" creationdate="20260625T172951Z">
         <seg>There were no rules in the Savage World, and that was a blessing most of the time, but it could also occasionally prove to be a bit of a pain.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
+        <seg>蛮荒天下，等级森严。谁要是礼数过多，只会适得其反。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261214T155750Z" creationid="soiln" creationdate="20261214T155750Z">
+        <seg> </seg>
       </tuv>
     </tu>
     <tu>
@@ -906820,6 +906870,14 @@ Why did she feel like he was an... old sissy who was even more revolting than Zh
     </tu>
     <tu>
       <tuv lang="zh-CN">
+        <seg>雨四没有起身，只是笑着点头。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261214T155743Z" creationid="soiln" creationdate="20261214T155743Z">
+        <seg> </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
         <seg>雨四灌了一口劣酒，抹了抹嘴，笑道：“那个陈平安，我去战场上，也瞥了几眼，就像涒滩所说，很狡猾，与他捉对厮杀，是个极其难缠的主儿。”</seg>
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20260527T111018Z" creationid="Yuanl" creationdate="20260527T111018Z">
@@ -906892,6 +906950,14 @@ Why did she feel like he was an... old sissy who was even more revolting than Zh
     </tu>
     <tu>
       <tuv lang="zh-CN">
+        <seg>雨四笑道：「这就是浩然天下啊，富饶，只要不打仗，没有那大的旱水蝗灾，就会人与人相处融洽，很少打生打死，所以人就多了。与我们家乡是不太一样。」</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261214T160357Z" creationid="soiln" creationdate="20261214T160304Z">
+        <seg>"This is the Majestic World," Yu Si replied with a smile. "They've grown used to living in peace and abundance, and people coexist in harmony here, which is why there are so many of them. Things are very different here compared with back home."</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
         <seg>雨四能够保证暂时不死，却绝不好受。</seg>
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20260825T085528Z" creationid="Yuanl" creationdate="20260825T085502Z">
@@ -906912,6 +906978,14 @@ Why did she feel like he was an... old sissy who was even more revolting than Zh
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20260825T090105Z" creationid="Yuanl" creationdate="20260825T090105Z">
         <seg>A huge chunk of flesh was taken off Yu Si's cheek by Chen Ping'an's saber, and his body was already riddled with wounds.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
+        <seg>雨四解释道：「这是浩然天下独有之物，用来表彰那些学问好、道德高的男女。在书上看过这边的圣贤，曾经有个说法，今承大弊，淳风颓散，苟有一介之善，宜在旌表之例。大致意思是说，可以通过牌坊来彰扬人善。在浩然天下，有一座牌坊的家族立起，子孙都能跟着风光。」</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261214T161549Z" creationid="soiln" creationdate="20261214T161549Z">
+        <seg>"These archways are constructed to commemorate those who are well-learned and hold themselves to high ethical and moral standards," Yu Si explained. "It's considered a very high honor in the Majestic World, and all those who have these archways constructed in their names are highly respected, with even their descendants standing to benefit."</seg>
       </tuv>
     </tu>
     <tu>
