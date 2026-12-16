@@ -17320,8 +17320,8 @@ However, he immediately put on a smile when he faced the customer, asking, "Este
       <tuv lang="zh-CN">
         <seg>一个瞧着十七八岁的年轻女子，微胖身材，圆乎乎的脸庞，身穿棉布衣裳，她踮起脚跟，挺直腰肢，手持一根不知从哪捡来的枯树枝，将五六颗柿子打落在地，然后随手丢了树枝，弯腰捡起那些红彤彤的柿子，用棉衣兜起。</seg>
       </tuv>
-      <tuv lang="en-US" changeid="soiln" changedate="20261216T000332Z" creationid="soiln" creationdate="20261216T000332Z">
-        <seg>There was a young girl who appeared to have been around seventeen or eighteen years old. She was slightly chubby with a round face, and she was dressed in cotton clothes. She got up onto the tips of her toes and used a tree branch that she had picked up from somewhere to swat five or six tomatoes down from the tree. She then casually tossed the branch aside before bending down to gather up the tomatoes.</seg>
+      <tuv lang="en-US" changeid="soiln" changedate="20261216T002347Z" creationid="soiln" creationdate="20261216T000332Z">
+        <seg>There was a young woman who appeared to have been around seventeen or eighteen years old. She was slightly chubby with a round face, and she was dressed in cotton clothes. She got up onto the tips of her toes and used a tree branch that she had picked up from somewhere to swat five or six tomatoes down from the tree. She then casually tossed the branch aside before bending down to gather up the tomatoes.</seg>
       </tuv>
     </tu>
     <tu>
@@ -99283,7 +99283,7 @@ In the beginning, the osmanthus girls had also been enthralled by these incredib
       <tuv lang="zh-CN">
         <seg>仰止刚刚从战场撤回，硬生生挨了那齐廷济一剑，此刻不得不现出真身疗伤。</seg>
       </tuv>
-      <tuv lang="en-US" changeid="Yuanl" changedate="20261011T093740Z" creationid="Yuanl" creationdate="20261011T093740Z">
+      <tuv lang="en-US" changeid="Yuanl" changedate="20261011T093740Z" �reationid="Yuanl" creationdate="20261011T093740Z">
         <seg>Yang Zhi had just retreated from the battlefield, and she was forced to assume her true form to treat her wounds after being struck by a ruthless sword strike from Qi Tingji.</seg>
       </tuv>
     </tu>
@@ -120778,8 +120778,8 @@ However, he was even more perfunctory than the other great demons like Bai Ying,
       <tuv lang="zh-CN">
         <seg>先前在那县城文庙外，大概因为是霜降时分的缘故，有官员带着一帮儒生，在吟诵祝词，或耕或织，免风免雨。宜尔子孙，实我仓庾……</seg>
       </tuv>
-      <tuv lang="en-US" changeid="soiln" changedate="20261216T002248Z" creationid="soiln" creationdate="20261216T002248Z">
-        <seg>Earlier, she had encountered an official and a group of Confucian scholars outside the county town's Confucian temple, </seg>
+      <tuv lang="en-US" changeid="soiln" changedate="20261216T002259Z" creationid="soiln" creationdate="20261216T002248Z">
+        <seg> </seg>
       </tuv>
     </tu>
     <tu>
@@ -121414,6 +121414,14 @@ Alternatively... Jiang Shangzhen had already dealt with the mess after appearing
       </tuv>
       <tuv lang="en-US" changeid="soiln" changedate="20250817T131048Z" creationid="soiln" creationdate="20250817T130936Z">
         <seg>Earlier, he had taken a glance out into the rain before resigning the game, and the rain just so happened to abate right after he finished reviewing the game with the old man. </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
+        <seg>先前瞧见了那个站在石头旁的女子，孩子们至多瞥了几眼，谁也没搭理她，小婆娘瞧着面生，又不俊俏。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261216T002436Z" creationid="soiln" creationdate="20261216T002436Z">
+        <seg> </seg>
       </tuv>
     </tu>
     <tu>
@@ -165907,6 +165915,14 @@ Dazzling silver light erupted out of the rift as the warrior's golden armor fell
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20240922T011246Z" creationid="Yuanl" creationdate="20240922T011246Z">
         <seg>In any case, she felt like this bamboo slip was inferior to all of Master's other bamboo slips.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
+        <seg>反正她都听不懂，只学了些浩然天下的大雅言，此外桐叶洲雅言不会说，听不来，各国官话、方言更是半点不知，只是瞧着那帮读了书当上官和尚未当上官的，凑一堆，为民请命做些事，挺像一回事的。只是那个穿官服的，是不是过于肥头大耳了些，红光满脸，连脖子都快瞧不见了。读书人难道不都该是周先生那般清清瘦瘦？</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261216T002301Z" creationid="soiln" creationdate="20261216T002301Z">
+        <seg> </seg>
       </tuv>
     </tu>
     <tu>
@@ -246081,6 +246097,14 @@ All of a sudden, she stopped cold in her tracks, then roared, "Go!"</seg>
       </tuv>
       <tuv lang="en-US" changeid="User" changedate="20240302T054245Z" creationid="User" creationdate="20240302T054245Z">
         <seg>The woman continued onward with a smile as she said, "Pardon me, but I'll have to take your head to earn myself some money for makeup."</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
+        <seg>她继续独自游历。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261216T002508Z" creationid="soiln" creationdate="20261216T002508Z">
+        <seg>She continued traveling along, following a trail of spiritual energy to a small immortal faction, something that was rather rare on the Parasol Leaf Continent.</seg>
       </tuv>
     </tu>
     <tu>
@@ -374127,6 +374151,14 @@ Behind him, Fan Dache felt like Chen Ping'an had instantly vanished from the spo
     </tu>
     <tu>
       <tuv lang="zh-CN">
+        <seg>循着灵气运转的蛛丝马迹，总算瞧见了一处仙家门派，是个小门户，在这桐叶洲不算多见。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261216T002509Z" creationid="soiln" creationdate="20261216T002509Z">
+        <seg> </seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
         <seg>循着这条心路，陈平安的心境便很明了，差点害死了刘羡阳，是我陈平安的错，所以我死了就死了，讲完自己那点对方都不愿意听的道理，一了百了。</seg>
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20240317T062611Z" creationid="Yuanl" creationdate="20240317T062541Z">
@@ -420829,6 +420861,14 @@ Among these records were some rumors about the fire god having some disagreement
       </tuv>
       <tuv lang="en-US" changeid="Yuanl" changedate="20251103T101326Z" creationid="Yuanl" creationdate="20251103T095831Z">
         <seg>A group of female cultivators in colorful robes had played on a swing beneath the sea of clouds, with their silvery laughter and chatter drawing many whistles and shouts from the male cultivators on the immortal ship. The two parties were going to pass each other and never meet again in the future, so the comments from the male cultivators became slightly crude and wanton.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="zh-CN">
+        <seg>有一群骑竹马嬉戏而过的孩子，玩那抬轿子娶媳妇的过家家去了。</seg>
+      </tuv>
+      <tuv lang="en-US" changeid="soiln" changedate="20261216T002436Z" creationid="soiln" creationdate="20261216T002341Z">
+        <seg>A group playing children ran past the tablet, and as they did so, they spared a few curious glances at the woman, but no one spoke to her. She was an unfamiliar face, but she wasn't particularly beautiful, nor did she possess any other noteworthy physical characteristics.</seg>
       </tuv>
     </tu>
     <tu>
