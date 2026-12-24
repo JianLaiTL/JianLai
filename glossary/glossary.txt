@@ -1375,16 +1375,10 @@
 谢大将军	Great General Xie
 金宣	Jin Xuan
 碧春阁	Jade Spring Pavilion
-金明	Jin Ming
 金家	Jin Clan
 世子	heir
 金宣	Jin Xuan
 炼器	tool refinement
-谢世子	Heir Xie
-无面	Faceless
-无面兄	Brother Faceless
-空间袋	Spatial Sack
-柳十	Liu Shi
 青雷宗	Blue Thunder Sect
 十二部大将	twelve military officers
 柳祖师	Ancestor Liu
@@ -7855,3 +7849,6 @@ F凌寒	Ling Han
 晁朴	Chao Pu
 刘十六	Liu Shiliu
 西方佛国	Western Buddhist Nation
+紫府山	Purple Manor Mountain
+超然台	Transcendant Platform
+陈稳	Chen Wen
